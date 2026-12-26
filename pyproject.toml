@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 authors = [{ name = "Ethan Havemann" }]
-requires-python = ">=3.12"
+requires-python = ">=3.10"
 dependencies = []
 
 [project.scripts]
@@ -28,18 +28,12 @@ line-length = 100
 
 [tool.ruff.lint]
 select = [
-    # isort
     "I",
-    # pyflakes
     "F",
-    # pycodestyle
     "E",
     "W",
-    # pyupgrade
     "UP",
-    # flake8-bugbear
     "B",
-    # flake8-annotations
     "ANN",
 ]
 ignore = ["E501", "E402"]
